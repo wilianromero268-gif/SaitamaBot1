@@ -14,7 +14,7 @@
     "@adiwajshing/keyed-db": "^0.2.4",
     "@axel-dev09/zen-dl": "latest",
     "@hiudyy/ytdl": "^0.2.3",
-    "@whiskeysockets/baileys": "github:itsliaaa/baileys",
+    "@whiskeysockets/baileys": "^6.7.5",
     "awesome-phonenumber": "^6.10.0",
     "axios": "^1.6.8",
     "chalk": "^5.3.0",
@@ -36,7 +36,7 @@
     "pdf-lib": "^1.17.1",
     "pino": "^8.0.0",
     "uuid": "^11.1.0",
-    "yt-search": "^2.10.4", 
+    "yt-search": "^2.10.4",
     "ytdlp-nodejs": "^3.4.5"
   }
 }
